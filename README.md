@@ -1,14 +1,15 @@
 # Scrumbula
 
-Scrum learning game for children.
+Idea for a game that teaches Scrum to children.
 
-## Features
+## Status
 
-- Playful introduction to Scrum roles and ceremonies
+This repository only holds the idea. It has no code yet.
 
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
